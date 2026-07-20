@@ -9,6 +9,8 @@ SHARED_ENV_EXCLUDE = frozenset(
     [
         # Docker Compose profile selection
         "COMPOSE_PROFILES",
+        # Docker image registry prefix used by Compose interpolation
+        "DOCKER_REGISTRY",
         # Worker health check orchestration flags (consumed by docker-compose,
         # not by the application running inside the container)
         "COMPOSE_WORKER_HEALTHCHECK_DISABLED",
